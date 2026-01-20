@@ -163,3 +163,18 @@ AUTH_USER_MODEL = 'users.Usuario'
 CRISPY_ALLOWED_TEMPLATE_PACKS = "bootstrap5"
 CRISPY_TEMPLATE_PACK = "bootstrap5"
 
+
+import os
+
+ALLOWED_HOSTS = ['.vercel.app', '.now.sh', 'localhost', '127.0.0.1']
+
+STATIC_URL = '/static/'
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
+STATICFILES_DIRS = [os.path.join(BASE_DIR, 'static')]
+
+MEDIA_URL = '/media/'
+MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+
+# Usa variables de entorno para SECRET_KEY y DEBUG
+SECRET_KEY = os.environ.get('SECRET_KEY', 'clave-insegura')
+DEBUG = os.environ.get('DEBUG', 'False') == 'True'

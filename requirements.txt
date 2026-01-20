@@ -8,6 +8,7 @@ defusedxml==0.7.1
 Django==5.2
 django-allauth==0.61.0
 django-crispy-forms==2.5
+djangorestframework==3.16.1
 Faker==38.2.0
 gunicorn==23.0.0
 idna==3.11
